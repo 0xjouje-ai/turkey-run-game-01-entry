@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — The Great Turkey Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1808;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    background: #f7b733;
+    border: 6px solid #ff9f1c;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  }
+  #hint {
+    color: #fff3d6;
+    font-size: 15px;
+    margin-top: 10px;
+    opacity: 0.85;
+  }
+  #hint b { color: #ff9f1c; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>↑ / SPACE</b> jump &nbsp;·&nbsp; <b>↓</b> hide in a haystack &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; click to jump</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
